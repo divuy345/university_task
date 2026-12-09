@@ -1,0 +1,11 @@
+*.rpyc
+*.rpymc
+game/cache/
+
+game/saves/
+traceback.txt
+log.txt
+
+.vscode/
+Thumbs.db
+.DS_Store
